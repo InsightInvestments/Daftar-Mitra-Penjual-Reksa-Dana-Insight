@@ -1,10 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>QR Code YouTube</title>
+<title>QR Code Insight</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+text-align:center;
+margin-top:60px;
+}
+</style>
 </head>
-<body style="text-align:center; margin-top:50px; font-family:Arial;">
-    <h2>Scan QR Code Below</h2>
-    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://www.youtube.com/watch?v=FBqugy3xnns&t=10s" alt="QR Code">
+
+<body>
+
+<h2>Scan QR Code</h2>
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=https://insights.id/id/how-to-invest#partner" 
+alt="QR Code Insight">
+
+<p>Scan untuk menuju halaman partner Insight</p>
+
 </body>
 </html>
